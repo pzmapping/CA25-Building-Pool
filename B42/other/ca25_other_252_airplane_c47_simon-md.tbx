@@ -1,0 +1,1059 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<building version="4" width="27" height="29" ExteriorWall="3" ExteriorWallTrim="0" Door="2" DoorFrame="1" Window="25" Curtains="0" Shutters="0" Stairs="24" RoofCap="21" RoofSlope="22" RoofTop="23" GrimeWall="0">
+ <tile_entry category="door_frames">
+  <tile enum="West" tile="fixtures_doors_frames_01_000"/>
+  <tile enum="North" tile="fixtures_doors_frames_01_001"/>
+ </tile_entry>
+ <tile_entry category="doors">
+  <tile enum="West" tile="fixtures_doors_01_000"/>
+  <tile enum="North" tile="fixtures_doors_01_001"/>
+  <tile enum="WestOpen" tile="fixtures_doors_01_002"/>
+  <tile enum="NorthOpen" tile="fixtures_doors_01_003"/>
+ </tile_entry>
+ <tile_entry category="exterior_walls">
+  <tile enum="West" tile="walls_exterior_house_02_000"/>
+  <tile enum="North" tile="walls_exterior_house_02_001"/>
+  <tile enum="NorthWest" tile="walls_exterior_house_02_002"/>
+  <tile enum="SouthEast" tile="walls_exterior_house_02_003"/>
+  <tile enum="WestWindow" tile="walls_exterior_house_02_008"/>
+  <tile enum="NorthWindow" tile="walls_exterior_house_02_009"/>
+  <tile enum="WestDoor" tile="walls_exterior_house_02_010"/>
+  <tile enum="NorthDoor" tile="walls_exterior_house_02_011"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_000"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_002"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_004"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_011"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_018"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_042"/>
+ </tile_entry>
+ <tile_entry category="grime_floor">
+  <tile enum="West" tile="overlay_grime_floor_01_028"/>
+  <tile enum="North" tile="overlay_grime_floor_01_029"/>
+  <tile enum="East" tile="overlay_grime_floor_01_037"/>
+  <tile enum="South" tile="overlay_grime_floor_01_036"/>
+  <tile enum="SouthWest" tile="overlay_grime_floor_01_039"/>
+  <tile enum="NorthWest" tile="overlay_grime_floor_01_030"/>
+  <tile enum="NorthEast" tile="overlay_grime_floor_01_031"/>
+  <tile enum="SouthEast" tile="overlay_grime_floor_01_038"/>
+ </tile_entry>
+ <tile_entry category="grime_wall">
+  <tile enum="West" tile="overlay_grime_wall_01_016"/>
+  <tile enum="North" tile="overlay_grime_wall_01_017"/>
+  <tile enum="NorthWest" tile="overlay_grime_wall_01_018"/>
+  <tile enum="SouthEast" tile="overlay_grime_wall_01_019"/>
+  <tile enum="WestWindow" tile="overlay_grime_wall_01_024"/>
+  <tile enum="NorthWindow" tile="overlay_grime_wall_01_025"/>
+  <tile enum="WestDoor" tile="overlay_grime_wall_01_026"/>
+  <tile enum="NorthDoor" tile="overlay_grime_wall_01_027"/>
+  <tile enum="WestTrim" tile="overlay_grime_wall_01_040"/>
+  <tile enum="NorthTrim" tile="overlay_grime_wall_01_041"/>
+  <tile enum="NorthWestTrim" tile="overlay_grime_wall_01_042"/>
+  <tile enum="SouthEastTrim" tile="overlay_grime_wall_01_043"/>
+  <tile enum="WestDoubleLeft" tile="overlay_grime_wall_01_044"/>
+  <tile enum="WestDoubleRight" tile="overlay_grime_wall_01_045"/>
+  <tile enum="NorthDoubleLeft" tile="overlay_grime_wall_01_046"/>
+  <tile enum="NorthDoubleRight" tile="overlay_grime_wall_01_047"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="location_restaurant_seahorse_01_004"/>
+  <tile enum="North" tile="location_restaurant_seahorse_01_005"/>
+  <tile enum="NorthWest" tile="location_restaurant_seahorse_01_006"/>
+  <tile enum="SouthEast" tile="location_restaurant_seahorse_01_007"/>
+  <tile enum="WestWindow" tile="location_restaurant_seahorse_01_012"/>
+  <tile enum="NorthWindow" tile="location_restaurant_seahorse_01_013"/>
+  <tile enum="WestDoor" tile="location_restaurant_seahorse_01_014"/>
+  <tile enum="NorthDoor" tile="location_restaurant_seahorse_01_015"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_commercial_01_048"/>
+  <tile enum="North" tile="walls_commercial_01_049"/>
+  <tile enum="NorthWest" tile="walls_commercial_01_050"/>
+  <tile enum="SouthEast" tile="walls_commercial_01_051"/>
+  <tile enum="WestWindow" tile="walls_commercial_01_056"/>
+  <tile enum="NorthWindow" tile="walls_commercial_01_057"/>
+  <tile enum="WestDoor" tile="walls_commercial_01_058"/>
+  <tile enum="NorthDoor" tile="walls_commercial_01_059"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_bathroom_01_016"/>
+  <tile enum="North" tile="walls_interior_bathroom_01_017"/>
+  <tile enum="NorthWest" tile="walls_interior_bathroom_01_018"/>
+  <tile enum="SouthEast" tile="walls_interior_bathroom_01_019"/>
+  <tile enum="WestWindow" tile="walls_interior_bathroom_01_024"/>
+  <tile enum="NorthWindow" tile="walls_interior_bathroom_01_025"/>
+  <tile enum="WestDoor" tile="walls_interior_bathroom_01_026"/>
+  <tile enum="NorthDoor" tile="walls_interior_bathroom_01_027"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_01_020"/>
+  <tile enum="North" tile="walls_interior_house_01_021"/>
+  <tile enum="NorthWest" tile="walls_interior_house_01_022"/>
+  <tile enum="SouthEast" tile="walls_interior_house_01_023"/>
+  <tile enum="WestWindow" tile="walls_interior_house_01_028"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_01_029"/>
+  <tile enum="WestDoor" tile="walls_interior_house_01_030"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_01_031"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_02_000"/>
+  <tile enum="North" tile="walls_interior_house_02_001"/>
+  <tile enum="NorthWest" tile="walls_interior_house_02_002"/>
+  <tile enum="SouthEast" tile="walls_interior_house_02_003"/>
+  <tile enum="WestWindow" tile="walls_interior_house_02_008"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_02_009"/>
+  <tile enum="WestDoor" tile="walls_interior_house_02_010"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_02_011"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_02_004"/>
+  <tile enum="North" tile="walls_interior_house_02_005"/>
+  <tile enum="NorthWest" tile="walls_interior_house_02_006"/>
+  <tile enum="SouthEast" tile="walls_interior_house_02_007"/>
+  <tile enum="WestWindow" tile="walls_interior_house_02_012"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_02_013"/>
+  <tile enum="WestDoor" tile="walls_interior_house_02_014"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_02_015"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_03_020"/>
+  <tile enum="North" tile="walls_interior_house_03_021"/>
+  <tile enum="NorthWest" tile="walls_interior_house_03_022"/>
+  <tile enum="SouthEast" tile="walls_interior_house_03_023"/>
+  <tile enum="WestWindow" tile="walls_interior_house_03_028"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_03_029"/>
+  <tile enum="WestDoor" tile="walls_interior_house_03_030"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_03_031"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_03_036"/>
+  <tile enum="North" tile="walls_interior_house_03_037"/>
+  <tile enum="NorthWest" tile="walls_interior_house_03_038"/>
+  <tile enum="SouthEast" tile="walls_interior_house_03_039"/>
+  <tile enum="WestWindow" tile="walls_interior_house_03_044"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_03_045"/>
+  <tile enum="WestDoor" tile="walls_interior_house_03_046"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_03_047"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_04_084"/>
+  <tile enum="North" tile="walls_interior_house_04_085"/>
+  <tile enum="NorthWest" tile="walls_interior_house_04_086"/>
+  <tile enum="SouthEast" tile="walls_interior_house_04_087"/>
+  <tile enum="WestWindow" tile="walls_interior_house_04_092"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_04_093"/>
+  <tile enum="WestDoor" tile="walls_interior_house_04_094"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_04_095"/>
+ </tile_entry>
+ <tile_entry category="roof_caps">
+  <tile enum="CapRiseE1" tile="walls_exterior_roofs_09_000"/>
+  <tile enum="CapRiseE2" tile="walls_exterior_roofs_09_001"/>
+  <tile enum="CapRiseE3" tile="walls_exterior_roofs_09_002"/>
+  <tile enum="CapFallE1" tile="walls_exterior_roofs_09_008"/>
+  <tile enum="CapFallE2" tile="walls_exterior_roofs_09_009"/>
+  <tile enum="CapFallE3" tile="walls_exterior_roofs_09_010"/>
+  <tile enum="CapRiseS1" tile="walls_exterior_roofs_09_013"/>
+  <tile enum="CapRiseS2" tile="walls_exterior_roofs_09_012"/>
+  <tile enum="CapRiseS3" tile="walls_exterior_roofs_09_011"/>
+  <tile enum="CapFallS1" tile="walls_exterior_roofs_09_005"/>
+  <tile enum="CapFallS2" tile="walls_exterior_roofs_09_004"/>
+  <tile enum="CapFallS3" tile="walls_exterior_roofs_09_003"/>
+  <tile enum="PeakPt5S" tile="walls_exterior_roofs_09_007"/>
+  <tile enum="PeakPt5E" tile="walls_exterior_roofs_09_015"/>
+  <tile enum="PeakOnePt5S" tile="walls_exterior_roofs_09_006"/>
+  <tile enum="PeakOnePt5E" tile="walls_exterior_roofs_09_014"/>
+  <tile enum="PeakTwoPt5S" tile="walls_exterior_roofs_09_017"/>
+  <tile enum="PeakTwoPt5E" tile="walls_exterior_roofs_09_016"/>
+  <tile enum="CapGapS1" tile=""/>
+  <tile enum="CapGapS2" tile=""/>
+  <tile enum="CapGapS3" tile="walls_exterior_house_02_001"/>
+  <tile enum="CapGapE1" tile=""/>
+  <tile enum="CapGapE2" tile=""/>
+  <tile enum="CapGapE3" tile="walls_exterior_house_02_000"/>
+  <tile enum="CapShallowRiseS1" tile="walls_exterior_roofs_09_054"/>
+  <tile enum="CapShallowRiseS2" tile="walls_exterior_roofs_09_055"/>
+  <tile enum="CapShallowFallS1" tile="walls_exterior_roofs_09_051"/>
+  <tile enum="CapShallowFallS2" tile="walls_exterior_roofs_09_050"/>
+  <tile enum="CapShallowRiseE1" tile="walls_exterior_roofs_09_048"/>
+  <tile enum="CapShallowRiseE2" tile="walls_exterior_roofs_09_049"/>
+  <tile enum="CapShallowFallE1" tile="walls_exterior_roofs_09_053"/>
+  <tile enum="CapShallowFallE2" tile="walls_exterior_roofs_09_052"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="roofs_05_032"/>
+  <tile enum="SlopeS2" tile="roofs_05_033"/>
+  <tile enum="SlopeS3" tile="roofs_05_034"/>
+  <tile enum="SlopeE1" tile="roofs_05_037"/>
+  <tile enum="SlopeE2" tile="roofs_05_036"/>
+  <tile enum="SlopeE3" tile="roofs_05_035"/>
+  <tile enum="SlopePt5S" tile=""/>
+  <tile enum="SlopePt5E" tile=""/>
+  <tile enum="SlopeOnePt5S" tile="roofs_05_047"/>
+  <tile enum="SlopeOnePt5E" tile="roofs_05_046"/>
+  <tile enum="SlopeTwoPt5S" tile="roofs_05_079"/>
+  <tile enum="SlopeTwoPt5E" tile="roofs_05_078"/>
+  <tile enum="ShallowSlopeW1" tile="roofs_05_115"/>
+  <tile enum="ShallowSlopeW2" tile="roofs_05_114"/>
+  <tile enum="ShallowSlopeE1" tile="roofs_05_112"/>
+  <tile enum="ShallowSlopeE2" tile="roofs_05_113"/>
+  <tile enum="ShallowSlopeN1" tile="roofs_05_116"/>
+  <tile enum="ShallowSlopeN2" tile="roofs_05_117"/>
+  <tile enum="ShallowSlopeS1" tile="roofs_05_119"/>
+  <tile enum="ShallowSlopeS2" tile="roofs_05_118"/>
+  <tile enum="Inner1" tile="roofs_05_043"/>
+  <tile enum="Inner2" tile="roofs_05_044"/>
+  <tile enum="Inner3" tile="roofs_05_045"/>
+  <tile enum="Outer1" tile="roofs_05_040"/>
+  <tile enum="Outer2" tile="roofs_05_041"/>
+  <tile enum="Outer3" tile="roofs_05_042"/>
+  <tile enum="InnerPt5" tile="roofs_05_075"/>
+  <tile enum="InnerOnePt5" tile="roofs_05_076"/>
+  <tile enum="InnerTwoPt5" tile="roofs_05_077"/>
+  <tile enum="OuterPt5" tile="roofs_05_072"/>
+  <tile enum="OuterOnePt5" tile="roofs_05_073"/>
+  <tile enum="OuterTwoPt5" tile="roofs_05_074"/>
+  <tile enum="CornerSW1" tile="roofs_05_056"/>
+  <tile enum="CornerSW2" tile="roofs_05_057"/>
+  <tile enum="CornerSW3" tile="roofs_05_058"/>
+  <tile enum="CornerNE1" tile="roofs_05_061"/>
+  <tile enum="CornerNE2" tile="roofs_05_060"/>
+  <tile enum="CornerNE3" tile="roofs_05_059"/>
+ </tile_entry>
+ <tile_entry category="roof_tops">
+  <tile enum="West1" tile="floors_interior_tilesandwood_01_017" offset="-1,-1"/>
+  <tile enum="West2" tile="floors_interior_tilesandwood_01_017" offset="-2,-2"/>
+  <tile enum="West3" tile="floors_interior_tilesandwood_01_017"/>
+  <tile enum="North1" tile="floors_interior_tilesandwood_01_017" offset="-1,-1"/>
+  <tile enum="North2" tile="floors_interior_tilesandwood_01_017" offset="-2,-2"/>
+  <tile enum="North3" tile="floors_interior_tilesandwood_01_017"/>
+ </tile_entry>
+ <tile_entry category="stairs">
+  <tile enum="West1" tile="fixtures_stairs_01_048"/>
+  <tile enum="West2" tile="fixtures_stairs_01_049"/>
+  <tile enum="West3" tile="fixtures_stairs_01_050"/>
+  <tile enum="North1" tile="fixtures_stairs_01_056"/>
+  <tile enum="North2" tile="fixtures_stairs_01_057"/>
+  <tile enum="North3" tile="fixtures_stairs_01_058"/>
+ </tile_entry>
+ <tile_entry category="windows">
+  <tile enum="West" tile="fixtures_windows_01_008"/>
+  <tile enum="North" tile="fixtures_windows_01_009"/>
+ </tile_entry>
+ <user_tiles>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_000"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_001"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_002"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_003"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_004"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_005"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_006"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_007"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_008"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_009"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_010"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_011"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_012"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_013"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_014"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_015"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_016"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_017"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_018"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_019"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_020"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_021"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_022"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_023"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_024"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_025"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_026"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_027"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_028"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_029"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_030"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_031"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_032"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_033"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_034"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_035"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_036"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_037"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_038"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_039"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_040"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_041"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_042"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_043"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_044"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_045"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_046"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_047"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_048"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_049"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_050"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_051"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_052"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_053"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_054"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_055"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_056"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_057"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_058"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_059"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_060"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_061"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_062"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_063"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_064"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_066"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_067"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_068"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_069"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_070"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_071"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_072"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_073"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_074"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_075"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_076"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_077"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_078"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_079"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_080"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_081"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_082"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_083"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_084"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_085"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_086"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_087"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_088"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_089"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_090"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_091"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_092"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_093"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_094"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_095"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_096"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_097"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_098"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_099"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_100"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_101"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_102"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_103"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_104"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_105"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_106"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_107"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_108"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_109"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_110"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_111"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_112"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_113"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_114"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_115"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_116"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_117"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_118"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_119"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_120"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_121"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_122"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_123"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_124"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_125"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_126"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_127"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_128"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_129"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_130"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_131"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_132"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_133"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_134"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_135"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_136"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_137"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_138"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_139"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_140"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_141"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_142"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_143"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_144"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_145"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_146"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_147"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_148"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_149"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_150"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_151"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_152"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_153"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_154"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_155"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_156"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_157"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_158"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_159"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_160"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_161"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_162"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_163"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_164"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_165"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_166"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_167"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_168"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_169"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_170"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_171"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_172"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_173"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_174"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_175"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_176"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_177"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_178"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_179"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_180"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_181"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_182"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_184"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_185"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_186"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_187"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_188"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_189"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_190"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_191"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_192"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_193"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_194"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_195"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_196"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_197"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_198"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_199"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_200"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_201"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_202"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_203"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_204"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_205"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_206"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_207"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_208"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_209"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_210"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_211"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_212"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_213"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_214"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_215"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_216"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_217"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_218"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_219"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_220"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_221"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_222"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_223"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_224"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_225"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_226"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_227"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_228"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_229"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_230"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_231"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_232"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_233"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_234"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_235"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_236"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_237"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_238"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_239"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_240"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_241"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_242"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_243"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_244"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_245"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_246"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_247"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_248"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_249"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_250"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_251"/>
+  <tile tile="airplane_tiles_C47_03_Simon_MD_253"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_000"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_001"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_002"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_003"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_004"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_005"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_006"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_007"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_008"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_009"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_010"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_011"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_012"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_013"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_014"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_015"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_016"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_017"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_018"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_019"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_020"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_021"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_022"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_023"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_024"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_025"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_026"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_027"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_028"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_029"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_030"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_031"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_032"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_033"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_034"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_035"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_036"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_037"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_038"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_039"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_040"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_041"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_042"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_043"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_044"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_045"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_046"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_047"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_049"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_050"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_051"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_056"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_060"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_064"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_065"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_066"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_067"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_068"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_069"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_070"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_071"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_072"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_073"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_074"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_075"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_076"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_077"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_078"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_079"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_080"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_081"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_082"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_083"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_084"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_085"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_086"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_087"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_088"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_095"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_198"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_199"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_200"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_201"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_202"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_203"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_204"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_205"/>
+  <tile tile="airplane_tiles_C47_04_Simon_MD_206"/>
+  <tile tile="furniture_storage_02_009"/>
+  <tile tile="furniture_storage_02_011"/>
+  <tile tile="location_military_generic_01_000"/>
+  <tile tile="location_military_generic_01_008"/>
+ </user_tiles>
+ <used_tiles>3 15 9 10 11 14 5 16 17 4 18 20 12 8 19 7 6 13</used_tiles>
+ <used_furniture></used_furniture>
+ <room Name="Living Room" InternalName="gunstorestorage" Color="255 0 0" InteriorWall="0" InteriorWallTrim="0" Floor="0" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Dining Room" InternalName="diningroom" Color="255 0 128" InteriorWall="15" InteriorWallTrim="0" Floor="9" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Bathroom" InternalName="bathroom" Color="255 128 0" InteriorWall="14" InteriorWallTrim="0" Floor="5" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Kitchen" InternalName="kitchen" Color="0 255 0" InteriorWall="16" InteriorWallTrim="0" Floor="5" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Bedroom1" InternalName="bedroom" Color="0 0 255" InteriorWall="17" InteriorWallTrim="0" Floor="4" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Bedroom2" InternalName="bedroom" Color="0 64 255" InteriorWall="18" InteriorWallTrim="0" Floor="4" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Bedroom3" InternalName="bedroom" Color="0 128 255" InteriorWall="20" InteriorWallTrim="0" Floor="4" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Hallway for stairs" InternalName="livingroom" Color="200 200 200" InteriorWall="12" InteriorWallTrim="0" Floor="8" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Storage" InternalName="storageunit" Color="128 128 128" InteriorWall="19" InteriorWallTrim="0" Floor="7" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Laundry" InternalName="laundry" Color="0 255 255" InteriorWall="14" InteriorWallTrim="0" Floor="6" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <room Name="Garage" InternalName="garagestorage" Color="255 255 0" InteriorWall="13" InteriorWallTrim="0" Floor="8" GrimeFloor="10" GrimeWall="11" Ceiling="0"/>
+ <floor>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <attributes>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</attributes>
+  <tiles layer="Floor">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,335,332,334,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,333,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,331,332,331,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="FloorFurniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,51,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="FloorOverlay">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,250,74,74,74,74,74,74,74,74,74,74,0,0,0,0,74,74,74,74,74,74,74,74,74,74,74,0,
+0,246,242,237,232,228,221,0,0,0,0,0,0,0,0,0,122,132,140,146,152,158,163,168,173,177,181,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,91,93,74,74,32,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,90,92,74,74,74,30,31,76,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,88,89,74,74,74,74,74,74,74,77,251,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,87,86,85,84,83,82,81,80,79,78,75,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,323,322,321,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,326,325,324,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,328,0,327,303,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,342,0,342,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,342,0,342,0,0,0,123,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,182,197,189,0,343,0,343,0,113,114,124,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,198,190,0,343,0,343,39,0,115,125,133,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,205,199,191,183,336,0,338,40,0,116,126,134,0,0,0,0,0,0,0,0,
+0,0,0,0,0,222,216,211,206,200,192,184,337,0,339,41,0,117,127,135,141,147,153,0,0,0,0,0,
+0,0,238,233,224,223,217,212,207,201,193,185,336,0,338,42,0,118,128,136,142,148,154,159,164,169,0,0,
+247,243,239,234,229,225,218,213,208,202,194,186,337,0,339,43,0,119,129,137,143,149,155,160,165,170,174,178,
+248,244,240,235,230,226,219,214,209,203,195,187,336,0,338,44,0,120,130,138,144,150,156,161,166,171,175,179,
+249,245,241,236,231,227,220,215,210,204,196,188,337,0,339,0,0,121,131,139,145,151,157,162,167,172,176,180,
+0,0,0,0,0,0,0,0,0,0,0,0,340,0,341,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,340,0,0,304,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,342,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,342,342,342,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,342,342,342,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,94,0,57,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,103,99,95,0,58,62,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,110,107,104,100,96,0,59,63,66,69,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,111,108,105,101,97,0,60,64,67,70,72,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,112,109,106,102,98,0,61,65,68,71,73,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,330,329,319,4,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,312,320,319,19,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,313,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,314,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,315,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,316,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,317,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,318,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,306,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,307,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,308,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,310,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,306,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,307,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,308,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,310,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+ <floor>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <attributes>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</attributes>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,252,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,254,253,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,256,255,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,258,257,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,260,259,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,262,261,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,264,263,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,266,265,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,268,267,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,270,269,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,272,271,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,274,273,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,276,275,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,278,277,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,280,279,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,282,281,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,284,283,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,286,285,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,288,287,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,290,289,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,292,291,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,294,293,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,295,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,296,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,297,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,298,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,299,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+ <floor>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <attributes>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</attributes>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,300,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,301,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,302,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+</building>

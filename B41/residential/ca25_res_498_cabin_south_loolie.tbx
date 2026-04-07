@@ -1,0 +1,2523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<building version="3" width="20" height="20" ExteriorWall="33" ExteriorWallTrim="16" Door="3" DoorFrame="2" Window="100" Curtains="0" Shutters="0" Stairs="99" RoofCap="89" RoofSlope="97" RoofTop="0" GrimeWall="66">
+ <tile_entry category="door_frames">
+  <tile enum="West" tile="fixtures_doors_frames_01_006"/>
+  <tile enum="North" tile="fixtures_doors_frames_01_007"/>
+ </tile_entry>
+ <tile_entry category="door_frames">
+  <tile enum="West" tile="fixtures_doors_frames_01_008"/>
+  <tile enum="North" tile="fixtures_doors_frames_01_009"/>
+ </tile_entry>
+ <tile_entry category="doors">
+  <tile enum="West" tile="fixtures_doors_01_004"/>
+  <tile enum="North" tile="fixtures_doors_01_005"/>
+  <tile enum="WestOpen" tile="fixtures_doors_01_006"/>
+  <tile enum="NorthOpen" tile="fixtures_doors_01_007"/>
+ </tile_entry>
+ <tile_entry category="doors">
+  <tile enum="West" tile="fixtures_doors_01_008"/>
+  <tile enum="North" tile="fixtures_doors_01_009"/>
+  <tile enum="WestOpen" tile="fixtures_doors_01_010"/>
+  <tile enum="NorthOpen" tile="fixtures_doors_01_011"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_02_016"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_02_017"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_02_018"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_02_019"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_02_024"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_02_025"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_02_026"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_02_027"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_02_072"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_02_073"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_02_074"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_02_075"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_02_080"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_02_081"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_02_082"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_02_083"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_02_080"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_02_081"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_02_082"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_02_083"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_02_088"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_02_089"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_02_090"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_02_091"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_02_088"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_02_089"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_02_090"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_02_091"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_02_096"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_02_097"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_02_098"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_02_099"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_03_048"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_03_049"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_03_050"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_03_051"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_03_056"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_03_057"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_03_058"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_03_059"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="melos_tiles_walls_detailing_03_216"/>
+  <tile enum="North" tile="melos_tiles_walls_detailing_03_217"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_detailing_03_218"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_detailing_03_219"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_detailing_03_224"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_detailing_03_225"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_detailing_03_226"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_detailing_03_227"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_detailing_01_013"/>
+  <tile enum="North" tile="walls_detailing_01_014"/>
+  <tile enum="NorthWest" tile="walls_detailing_01_015"/>
+  <tile enum="SouthEast" tile=""/>
+  <tile enum="WestWindow" tile="walls_detailing_01_021"/>
+  <tile enum="NorthWindow" tile="walls_detailing_01_022"/>
+  <tile enum="WestDoor" tile=""/>
+  <tile enum="NorthDoor" tile=""/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_detailing_01_016"/>
+  <tile enum="North" tile="walls_detailing_01_017"/>
+  <tile enum="NorthWest" tile="walls_detailing_01_018"/>
+  <tile enum="SouthEast" tile="walls_detailing_01_019"/>
+  <tile enum="WestWindow" tile="walls_detailing_01_016"/>
+  <tile enum="NorthWindow" tile="walls_detailing_01_017"/>
+  <tile enum="WestDoor" tile=""/>
+  <tile enum="NorthDoor" tile=""/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_interior_detailing_01_048"/>
+  <tile enum="North" tile="walls_interior_detailing_01_049"/>
+  <tile enum="NorthWest" tile="walls_interior_detailing_01_050"/>
+  <tile enum="SouthEast" tile="walls_interior_detailing_01_051"/>
+  <tile enum="WestWindow" tile="walls_interior_detailing_01_056"/>
+  <tile enum="NorthWindow" tile="walls_interior_detailing_01_057"/>
+  <tile enum="WestDoor" tile="walls_interior_detailing_01_058"/>
+  <tile enum="NorthDoor" tile="walls_interior_detailing_01_059"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_interior_detailing_01_052"/>
+  <tile enum="North" tile="walls_interior_detailing_01_053"/>
+  <tile enum="NorthWest" tile="walls_interior_detailing_01_054"/>
+  <tile enum="SouthEast" tile="walls_interior_detailing_01_055"/>
+  <tile enum="WestWindow" tile="walls_interior_detailing_01_060"/>
+  <tile enum="NorthWindow" tile="walls_interior_detailing_01_061"/>
+  <tile enum="WestDoor" tile="walls_interior_detailing_01_062"/>
+  <tile enum="NorthDoor" tile="walls_interior_detailing_01_063"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_interior_detailing_01_096"/>
+  <tile enum="North" tile="walls_interior_detailing_01_097"/>
+  <tile enum="NorthWest" tile="walls_interior_detailing_01_098"/>
+  <tile enum="SouthEast" tile="walls_interior_detailing_01_099"/>
+  <tile enum="WestWindow" tile="walls_interior_detailing_01_104"/>
+  <tile enum="NorthWindow" tile="walls_interior_detailing_01_105"/>
+  <tile enum="WestDoor" tile="walls_interior_detailing_01_106"/>
+  <tile enum="NorthDoor" tile="walls_interior_detailing_01_107"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_interior_detailing_01_100"/>
+  <tile enum="North" tile="walls_interior_detailing_01_101"/>
+  <tile enum="NorthWest" tile="walls_interior_detailing_01_102"/>
+  <tile enum="SouthEast" tile="walls_interior_detailing_01_103"/>
+  <tile enum="WestWindow" tile="walls_interior_detailing_01_108"/>
+  <tile enum="NorthWindow" tile="walls_interior_detailing_01_109"/>
+  <tile enum="WestDoor" tile="walls_interior_detailing_01_110"/>
+  <tile enum="NorthDoor" tile="walls_interior_detailing_01_111"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_000"/>
+  <tile enum="North" tile="walls_trim_ddd_01_001"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_002"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_003"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_008"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_009"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_010"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_011"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_004"/>
+  <tile enum="North" tile="walls_trim_ddd_01_005"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_006"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_007"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_012"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_013"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_014"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_015"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_008"/>
+  <tile enum="North" tile="walls_trim_ddd_01_009"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_010"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_011"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_016"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_017"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_018"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_019"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_012"/>
+  <tile enum="North" tile="walls_trim_ddd_01_013"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_014"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_015"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_020"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_021"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_022"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_023"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_016"/>
+  <tile enum="North" tile="walls_trim_ddd_01_017"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_018"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_019"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_024"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_025"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_026"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_027"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_020"/>
+  <tile enum="North" tile="walls_trim_ddd_01_021"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_022"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_023"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_028"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_029"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_030"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_031"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_024"/>
+  <tile enum="North" tile="walls_trim_ddd_01_025"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_026"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_027"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_032"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_033"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_034"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_035"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_040"/>
+  <tile enum="North" tile="walls_trim_ddd_01_041"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_042"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_043"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_048"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_049"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_050"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_051"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_048"/>
+  <tile enum="North" tile="walls_trim_ddd_01_049"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_050"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_051"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_056"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_057"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_058"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_059"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_052"/>
+  <tile enum="North" tile="walls_trim_ddd_01_053"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_054"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_055"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_060"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_061"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_062"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_063"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_056"/>
+  <tile enum="North" tile="walls_trim_ddd_01_057"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_058"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_059"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_064"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_065"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_066"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_067"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_060"/>
+  <tile enum="North" tile="walls_trim_ddd_01_061"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_062"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_063"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_068"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_069"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_070"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_071"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_080"/>
+  <tile enum="North" tile="walls_trim_ddd_01_081"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_082"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_083"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_088"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_089"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_090"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_091"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_088"/>
+  <tile enum="North" tile="walls_trim_ddd_01_089"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_090"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_091"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_096"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_097"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_098"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_099"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_092"/>
+  <tile enum="North" tile="walls_trim_ddd_01_093"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_094"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_095"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_100"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_101"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_102"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_103"/>
+ </tile_entry>
+ <tile_entry category="exterior_wall_trim">
+  <tile enum="West" tile="walls_trim_ddd_01_096"/>
+  <tile enum="North" tile="walls_trim_ddd_01_097"/>
+  <tile enum="NorthWest" tile="walls_trim_ddd_01_098"/>
+  <tile enum="SouthEast" tile="walls_trim_ddd_01_099"/>
+  <tile enum="WestWindow" tile="walls_trim_ddd_01_104"/>
+  <tile enum="NorthWindow" tile="walls_trim_ddd_01_105"/>
+  <tile enum="WestDoor" tile="walls_trim_ddd_01_106"/>
+  <tile enum="NorthDoor" tile="walls_trim_ddd_01_107"/>
+ </tile_entry>
+ <tile_entry category="exterior_walls">
+  <tile enum="West" tile="walls_exterior_wooden_01_024"/>
+  <tile enum="North" tile="walls_exterior_wooden_01_025"/>
+  <tile enum="NorthWest" tile="walls_exterior_wooden_01_026"/>
+  <tile enum="SouthEast" tile="walls_exterior_wooden_01_027"/>
+  <tile enum="WestWindow" tile="walls_exterior_wooden_01_032"/>
+  <tile enum="NorthWindow" tile="walls_exterior_wooden_01_033"/>
+  <tile enum="WestDoor" tile="walls_exterior_wooden_01_034"/>
+  <tile enum="NorthDoor" tile="walls_exterior_wooden_01_035"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_exterior_natural_01_020"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_exterior_tilesandstone_01_001"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_exterior_tilesandstone_01_002"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_001"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_002"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_003"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_004"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_008"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_009"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_010"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_carpet_01_011"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_013"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_018"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_019"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_023"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_040"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_041"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_042"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_045"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_046"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_048"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_01_049"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_032"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_033"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_040"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_041"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_042"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_043"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_051"/>
+ </tile_entry>
+ <tile_entry category="floors">
+  <tile enum="Floor" tile="floors_interior_tilesandwood_erika_01_059"/>
+ </tile_entry>
+ <tile_entry category="grime_floor">
+  <tile enum="West" tile="overlay_grime_floor_01_000"/>
+  <tile enum="North" tile="overlay_grime_floor_01_001"/>
+  <tile enum="East" tile="overlay_grime_floor_01_009"/>
+  <tile enum="South" tile="overlay_grime_floor_01_008"/>
+  <tile enum="SouthWest" tile="overlay_grime_floor_01_011"/>
+  <tile enum="NorthWest" tile="overlay_grime_floor_01_002"/>
+  <tile enum="NorthEast" tile="overlay_grime_floor_01_003"/>
+  <tile enum="SouthEast" tile="overlay_grime_floor_01_010"/>
+ </tile_entry>
+ <tile_entry category="grime_floor">
+  <tile enum="West" tile="overlay_grime_floor_01_028"/>
+  <tile enum="North" tile="overlay_grime_floor_01_029"/>
+  <tile enum="East" tile="overlay_grime_floor_01_037"/>
+  <tile enum="South" tile="overlay_grime_floor_01_036"/>
+  <tile enum="SouthWest" tile="overlay_grime_floor_01_039"/>
+  <tile enum="NorthWest" tile="overlay_grime_floor_01_030"/>
+  <tile enum="NorthEast" tile="overlay_grime_floor_01_031"/>
+  <tile enum="SouthEast" tile="overlay_grime_floor_01_038"/>
+ </tile_entry>
+ <tile_entry category="grime_wall">
+  <tile enum="West" tile="overlay_grime_wall_01_000"/>
+  <tile enum="North" tile="overlay_grime_wall_01_001"/>
+  <tile enum="NorthWest" tile="overlay_grime_wall_01_002"/>
+  <tile enum="SouthEast" tile="overlay_grime_wall_01_003"/>
+  <tile enum="WestWindow" tile="overlay_grime_wall_01_008"/>
+  <tile enum="NorthWindow" tile="overlay_grime_wall_01_009"/>
+  <tile enum="WestDoor" tile="overlay_grime_wall_01_010"/>
+  <tile enum="NorthDoor" tile="overlay_grime_wall_01_011"/>
+  <tile enum="WestTrim" tile="overlay_grime_wall_01_032"/>
+  <tile enum="NorthTrim" tile="overlay_grime_wall_01_033"/>
+  <tile enum="NorthWestTrim" tile="overlay_grime_wall_01_034"/>
+  <tile enum="SouthEastTrim" tile="overlay_grime_wall_01_035"/>
+  <tile enum="WestDoubleLeft" tile="overlay_grime_wall_01_036"/>
+  <tile enum="WestDoubleRight" tile="overlay_grime_wall_01_037"/>
+  <tile enum="NorthDoubleLeft" tile="overlay_grime_wall_01_038"/>
+  <tile enum="NorthDoubleRight" tile="overlay_grime_wall_01_039"/>
+ </tile_entry>
+ <tile_entry category="grime_wall">
+  <tile enum="West" tile="overlay_grime_wall_01_016"/>
+  <tile enum="North" tile="overlay_grime_wall_01_017"/>
+  <tile enum="NorthWest" tile="overlay_grime_wall_01_018"/>
+  <tile enum="SouthEast" tile="overlay_grime_wall_01_019"/>
+  <tile enum="WestWindow" tile="overlay_grime_wall_01_024"/>
+  <tile enum="NorthWindow" tile="overlay_grime_wall_01_025"/>
+  <tile enum="WestDoor" tile="overlay_grime_wall_01_026"/>
+  <tile enum="NorthDoor" tile="overlay_grime_wall_01_027"/>
+  <tile enum="WestTrim" tile="overlay_grime_wall_01_040"/>
+  <tile enum="NorthTrim" tile="overlay_grime_wall_01_041"/>
+  <tile enum="NorthWestTrim" tile="overlay_grime_wall_01_042"/>
+  <tile enum="SouthEastTrim" tile="overlay_grime_wall_01_043"/>
+  <tile enum="WestDoubleLeft" tile="overlay_grime_wall_01_044"/>
+  <tile enum="WestDoubleRight" tile="overlay_grime_wall_01_045"/>
+  <tile enum="NorthDoubleLeft" tile="overlay_grime_wall_01_046"/>
+  <tile enum="NorthDoubleRight" tile="overlay_grime_wall_01_047"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile=""/>
+  <tile enum="North" tile=""/>
+  <tile enum="NorthWest" tile=""/>
+  <tile enum="SouthEast" tile=""/>
+  <tile enum="WestWindow" tile=""/>
+  <tile enum="NorthWindow" tile=""/>
+  <tile enum="WestDoor" tile=""/>
+  <tile enum="NorthDoor" tile=""/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="melos_tiles_walls_wood_01_032"/>
+  <tile enum="North" tile="melos_tiles_walls_wood_01_033"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_wood_01_034"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_wood_01_035"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_wood_01_040"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_wood_01_041"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_wood_01_042"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_wood_01_043"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="melos_tiles_walls_wood_01_048"/>
+  <tile enum="North" tile="melos_tiles_walls_wood_01_049"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_wood_01_050"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_wood_01_051"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_wood_01_056"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_wood_01_057"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_wood_01_058"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_wood_01_059"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="melos_tiles_walls_wood_03_000"/>
+  <tile enum="North" tile="melos_tiles_walls_wood_03_001"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_wood_03_002"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_wood_03_003"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_wood_03_008"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_wood_03_009"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_wood_03_010"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_wood_03_011"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="melos_tiles_walls_wood_03a_000"/>
+  <tile enum="North" tile="melos_tiles_walls_wood_03a_001"/>
+  <tile enum="NorthWest" tile="melos_tiles_walls_wood_03a_002"/>
+  <tile enum="SouthEast" tile="melos_tiles_walls_wood_03a_003"/>
+  <tile enum="WestWindow" tile="melos_tiles_walls_wood_03a_008"/>
+  <tile enum="NorthWindow" tile="melos_tiles_walls_wood_03a_009"/>
+  <tile enum="WestDoor" tile="melos_tiles_walls_wood_03a_010"/>
+  <tile enum="NorthDoor" tile="melos_tiles_walls_wood_03a_011"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_01_020"/>
+  <tile enum="North" tile="pert_walls_01_021"/>
+  <tile enum="NorthWest" tile="pert_walls_01_022"/>
+  <tile enum="SouthEast" tile="pert_walls_01_023"/>
+  <tile enum="WestWindow" tile="pert_walls_01_028"/>
+  <tile enum="NorthWindow" tile="pert_walls_01_029"/>
+  <tile enum="WestDoor" tile="pert_walls_01_030"/>
+  <tile enum="NorthDoor" tile="pert_walls_01_031"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_01_032"/>
+  <tile enum="North" tile="pert_walls_01_033"/>
+  <tile enum="NorthWest" tile="pert_walls_01_034"/>
+  <tile enum="SouthEast" tile="pert_walls_01_035"/>
+  <tile enum="WestWindow" tile="pert_walls_01_040"/>
+  <tile enum="NorthWindow" tile="pert_walls_01_041"/>
+  <tile enum="WestDoor" tile="pert_walls_01_042"/>
+  <tile enum="NorthDoor" tile="pert_walls_01_043"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_1_068"/>
+  <tile enum="North" tile="pert_walls_wallpaper_1_069"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_1_070"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_1_071"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_1_076"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_1_077"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_1_078"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_1_079"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_000"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_001"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_002"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_003"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_008"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_009"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_010"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_011"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_004"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_005"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_006"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_007"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_012"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_013"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_014"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_015"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_020"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_021"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_022"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_023"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_028"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_029"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_030"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_031"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_032"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_033"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_034"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_035"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_040"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_041"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_042"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_043"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_036"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_037"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_038"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_039"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_044"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_045"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_046"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_047"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="pert_walls_wallpaper_2_048"/>
+  <tile enum="North" tile="pert_walls_wallpaper_2_049"/>
+  <tile enum="NorthWest" tile="pert_walls_wallpaper_2_050"/>
+  <tile enum="SouthEast" tile="pert_walls_wallpaper_2_051"/>
+  <tile enum="WestWindow" tile="pert_walls_wallpaper_2_056"/>
+  <tile enum="NorthWindow" tile="pert_walls_wallpaper_2_057"/>
+  <tile enum="WestDoor" tile="pert_walls_wallpaper_2_058"/>
+  <tile enum="NorthDoor" tile="pert_walls_wallpaper_2_059"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_exterior_house_02_000"/>
+  <tile enum="North" tile="walls_exterior_house_02_001"/>
+  <tile enum="NorthWest" tile="walls_exterior_house_02_002"/>
+  <tile enum="SouthEast" tile="walls_exterior_house_02_003"/>
+  <tile enum="WestWindow" tile="walls_exterior_house_02_008"/>
+  <tile enum="NorthWindow" tile="walls_exterior_house_02_009"/>
+  <tile enum="WestDoor" tile="walls_exterior_house_02_010"/>
+  <tile enum="NorthDoor" tile="walls_exterior_house_02_011"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_exterior_house_02_004"/>
+  <tile enum="North" tile="walls_exterior_house_02_005"/>
+  <tile enum="NorthWest" tile="walls_exterior_house_02_006"/>
+  <tile enum="SouthEast" tile="walls_exterior_house_02_007"/>
+  <tile enum="WestWindow" tile="walls_exterior_house_02_012"/>
+  <tile enum="NorthWindow" tile="walls_exterior_house_02_013"/>
+  <tile enum="WestDoor" tile="walls_exterior_house_02_014"/>
+  <tile enum="NorthDoor" tile="walls_exterior_house_02_015"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_exterior_wooden_01_024"/>
+  <tile enum="North" tile="walls_exterior_wooden_01_025"/>
+  <tile enum="NorthWest" tile="walls_exterior_wooden_01_026"/>
+  <tile enum="SouthEast" tile="walls_exterior_wooden_01_027"/>
+  <tile enum="WestWindow" tile="walls_exterior_wooden_01_032"/>
+  <tile enum="NorthWindow" tile="walls_exterior_wooden_01_033"/>
+  <tile enum="WestDoor" tile="walls_exterior_wooden_01_034"/>
+  <tile enum="NorthDoor" tile="walls_exterior_wooden_01_035"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_exterior_wooden_01_028"/>
+  <tile enum="North" tile="walls_exterior_wooden_01_029"/>
+  <tile enum="NorthWest" tile="walls_exterior_wooden_01_030"/>
+  <tile enum="SouthEast" tile="walls_exterior_wooden_01_031"/>
+  <tile enum="WestWindow" tile="walls_exterior_wooden_01_036"/>
+  <tile enum="NorthWindow" tile="walls_exterior_wooden_01_037"/>
+  <tile enum="WestDoor" tile="walls_exterior_wooden_01_038"/>
+  <tile enum="NorthDoor" tile="walls_exterior_wooden_01_039"/>
+ </tile_entry>
+ <tile_entry category="interior_walls">
+  <tile enum="West" tile="walls_interior_house_01_020"/>
+  <tile enum="North" tile="walls_interior_house_01_021"/>
+  <tile enum="NorthWest" tile="walls_interior_house_01_022"/>
+  <tile enum="SouthEast" tile="walls_interior_house_01_023"/>
+  <tile enum="WestWindow" tile="walls_interior_house_01_028"/>
+  <tile enum="NorthWindow" tile="walls_interior_house_01_029"/>
+  <tile enum="WestDoor" tile="walls_interior_house_01_030"/>
+  <tile enum="NorthDoor" tile="walls_interior_house_01_031"/>
+ </tile_entry>
+ <tile_entry category="roof_caps">
+  <tile enum="CapRiseE1" tile="walls_exterior_roofs_05_000"/>
+  <tile enum="CapRiseE2" tile="walls_exterior_roofs_05_001"/>
+  <tile enum="CapRiseE3" tile="walls_exterior_roofs_05_002"/>
+  <tile enum="CapFallE1" tile="walls_exterior_roofs_05_008"/>
+  <tile enum="CapFallE2" tile="walls_exterior_roofs_05_009"/>
+  <tile enum="CapFallE3" tile="walls_exterior_roofs_05_010"/>
+  <tile enum="CapRiseS1" tile="walls_exterior_roofs_05_013"/>
+  <tile enum="CapRiseS2" tile="walls_exterior_roofs_05_012"/>
+  <tile enum="CapRiseS3" tile="walls_exterior_roofs_05_011"/>
+  <tile enum="CapFallS1" tile="walls_exterior_roofs_05_005"/>
+  <tile enum="CapFallS2" tile="walls_exterior_roofs_05_004"/>
+  <tile enum="CapFallS3" tile="walls_exterior_roofs_05_003"/>
+  <tile enum="PeakPt5S" tile="walls_exterior_roofs_05_007"/>
+  <tile enum="PeakPt5E" tile="walls_exterior_roofs_05_015"/>
+  <tile enum="PeakOnePt5S" tile="walls_exterior_roofs_05_006"/>
+  <tile enum="PeakOnePt5E" tile="walls_exterior_roofs_05_014"/>
+  <tile enum="PeakTwoPt5S" tile="walls_exterior_roofs_05_017"/>
+  <tile enum="PeakTwoPt5E" tile="walls_exterior_roofs_05_016"/>
+  <tile enum="CapGapS1" tile=""/>
+  <tile enum="CapGapS2" tile=""/>
+  <tile enum="CapGapS3" tile=""/>
+  <tile enum="CapGapE1" tile=""/>
+  <tile enum="CapGapE2" tile=""/>
+  <tile enum="CapGapE3" tile=""/>
+  <tile enum="CapShallowRiseS1" tile="walls_exterior_roofs_05_054"/>
+  <tile enum="CapShallowRiseS2" tile="walls_exterior_roofs_05_055"/>
+  <tile enum="CapShallowFallS1" tile="walls_exterior_roofs_05_051"/>
+  <tile enum="CapShallowFallS2" tile="walls_exterior_roofs_05_050"/>
+  <tile enum="CapShallowRiseE1" tile="walls_exterior_roofs_05_048"/>
+  <tile enum="CapShallowRiseE2" tile="walls_exterior_roofs_05_049"/>
+  <tile enum="CapShallowFallE1" tile="walls_exterior_roofs_05_053"/>
+  <tile enum="CapShallowFallE2" tile="walls_exterior_roofs_05_052"/>
+ </tile_entry>
+ <tile_entry category="roof_caps">
+  <tile enum="CapRiseE1" tile="walls_exterior_roofs_06_000"/>
+  <tile enum="CapRiseE2" tile="walls_exterior_roofs_06_001"/>
+  <tile enum="CapRiseE3" tile="walls_exterior_roofs_06_002"/>
+  <tile enum="CapFallE1" tile="walls_exterior_roofs_06_008"/>
+  <tile enum="CapFallE2" tile="walls_exterior_roofs_06_009"/>
+  <tile enum="CapFallE3" tile="walls_exterior_roofs_06_010"/>
+  <tile enum="CapRiseS1" tile="walls_exterior_roofs_06_013"/>
+  <tile enum="CapRiseS2" tile="walls_exterior_roofs_06_012"/>
+  <tile enum="CapRiseS3" tile="walls_exterior_roofs_06_011"/>
+  <tile enum="CapFallS1" tile="walls_exterior_roofs_06_005"/>
+  <tile enum="CapFallS2" tile="walls_exterior_roofs_06_004"/>
+  <tile enum="CapFallS3" tile="walls_exterior_roofs_06_003"/>
+  <tile enum="PeakPt5S" tile="walls_exterior_roofs_06_007"/>
+  <tile enum="PeakPt5E" tile="walls_exterior_roofs_06_015"/>
+  <tile enum="PeakOnePt5S" tile="walls_exterior_roofs_06_006"/>
+  <tile enum="PeakOnePt5E" tile="walls_exterior_roofs_06_014"/>
+  <tile enum="PeakTwoPt5S" tile="walls_exterior_roofs_06_017"/>
+  <tile enum="PeakTwoPt5E" tile="walls_exterior_roofs_06_016"/>
+  <tile enum="CapGapS1" tile=""/>
+  <tile enum="CapGapS2" tile=""/>
+  <tile enum="CapGapS3" tile=""/>
+  <tile enum="CapGapE1" tile=""/>
+  <tile enum="CapGapE2" tile=""/>
+  <tile enum="CapGapE3" tile=""/>
+  <tile enum="CapShallowRiseS1" tile="walls_exterior_roofs_06_054"/>
+  <tile enum="CapShallowRiseS2" tile="walls_exterior_roofs_06_055"/>
+  <tile enum="CapShallowFallS1" tile="walls_exterior_roofs_06_051"/>
+  <tile enum="CapShallowFallS2" tile="walls_exterior_roofs_06_050"/>
+  <tile enum="CapShallowRiseE1" tile="walls_exterior_roofs_06_048"/>
+  <tile enum="CapShallowRiseE2" tile="walls_exterior_roofs_06_049"/>
+  <tile enum="CapShallowFallE1" tile="walls_exterior_roofs_06_053"/>
+  <tile enum="CapShallowFallE2" tile="walls_exterior_roofs_06_052"/>
+ </tile_entry>
+ <tile_entry category="roof_caps">
+  <tile enum="CapRiseE1" tile="walls_exterior_roofs_06_024"/>
+  <tile enum="CapRiseE2" tile="walls_exterior_roofs_06_025"/>
+  <tile enum="CapRiseE3" tile="walls_exterior_roofs_06_026"/>
+  <tile enum="CapFallE1" tile="walls_exterior_roofs_06_032"/>
+  <tile enum="CapFallE2" tile="walls_exterior_roofs_06_033"/>
+  <tile enum="CapFallE3" tile="walls_exterior_roofs_06_034"/>
+  <tile enum="CapRiseS1" tile="walls_exterior_roofs_06_037"/>
+  <tile enum="CapRiseS2" tile="walls_exterior_roofs_06_036"/>
+  <tile enum="CapRiseS3" tile="walls_exterior_roofs_06_035"/>
+  <tile enum="CapFallS1" tile="walls_exterior_roofs_06_029"/>
+  <tile enum="CapFallS2" tile="walls_exterior_roofs_06_028"/>
+  <tile enum="CapFallS3" tile="walls_exterior_roofs_06_027"/>
+  <tile enum="PeakPt5S" tile="walls_exterior_roofs_06_031"/>
+  <tile enum="PeakPt5E" tile="walls_exterior_roofs_06_039"/>
+  <tile enum="PeakOnePt5S" tile="walls_exterior_roofs_06_030"/>
+  <tile enum="PeakOnePt5E" tile="walls_exterior_roofs_06_038"/>
+  <tile enum="PeakTwoPt5S" tile="walls_exterior_roofs_06_041"/>
+  <tile enum="PeakTwoPt5E" tile="walls_exterior_roofs_06_040"/>
+  <tile enum="CapGapS1" tile=""/>
+  <tile enum="CapGapS2" tile=""/>
+  <tile enum="CapGapS3" tile=""/>
+  <tile enum="CapGapE1" tile=""/>
+  <tile enum="CapGapE2" tile=""/>
+  <tile enum="CapGapE3" tile=""/>
+  <tile enum="CapShallowRiseS1" tile="walls_exterior_roofs_06_062"/>
+  <tile enum="CapShallowRiseS2" tile="walls_exterior_roofs_06_063"/>
+  <tile enum="CapShallowFallS1" tile="walls_exterior_roofs_06_059"/>
+  <tile enum="CapShallowFallS2" tile="walls_exterior_roofs_06_058"/>
+  <tile enum="CapShallowRiseE1" tile="walls_exterior_roofs_06_056"/>
+  <tile enum="CapShallowRiseE2" tile="walls_exterior_roofs_06_057"/>
+  <tile enum="CapShallowFallE1" tile="walls_exterior_roofs_06_061"/>
+  <tile enum="CapShallowFallE2" tile="walls_exterior_roofs_06_060"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="melos_tiles_roofs_06b_016"/>
+  <tile enum="SlopeS2" tile="melos_tiles_roofs_06b_017"/>
+  <tile enum="SlopeS3" tile="melos_tiles_roofs_06b_018"/>
+  <tile enum="SlopeE1" tile="melos_tiles_roofs_06b_021"/>
+  <tile enum="SlopeE2" tile="melos_tiles_roofs_06b_020"/>
+  <tile enum="SlopeE3" tile="melos_tiles_roofs_06b_019"/>
+  <tile enum="SlopePt5S" tile="melos_tiles_roofs_06b_031" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="melos_tiles_roofs_06b_030" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="melos_tiles_roofs_06b_031"/>
+  <tile enum="SlopeOnePt5E" tile="melos_tiles_roofs_06b_030"/>
+  <tile enum="SlopeTwoPt5S" tile="melos_tiles_roofs_06b_031" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="melos_tiles_roofs_06b_030" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="melos_tiles_roofs_06b_027"/>
+  <tile enum="Inner2" tile="melos_tiles_roofs_06b_028"/>
+  <tile enum="Inner3" tile="melos_tiles_roofs_06b_029"/>
+  <tile enum="Outer1" tile="melos_tiles_roofs_06b_024"/>
+  <tile enum="Outer2" tile="melos_tiles_roofs_06b_025"/>
+  <tile enum="Outer3" tile="melos_tiles_roofs_06b_026"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="melos_tiles_roofs_06b_040"/>
+  <tile enum="CornerSW2" tile="melos_tiles_roofs_06b_041"/>
+  <tile enum="CornerSW3" tile="melos_tiles_roofs_06b_042"/>
+  <tile enum="CornerNE1" tile="melos_tiles_roofs_06b_045"/>
+  <tile enum="CornerNE2" tile="melos_tiles_roofs_06b_044"/>
+  <tile enum="CornerNE3" tile="melos_tiles_roofs_06b_043"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="melos_tiles_roofs_07b_016"/>
+  <tile enum="SlopeS2" tile="melos_tiles_roofs_07b_017"/>
+  <tile enum="SlopeS3" tile="melos_tiles_roofs_07b_018"/>
+  <tile enum="SlopeE1" tile="melos_tiles_roofs_07b_021"/>
+  <tile enum="SlopeE2" tile="melos_tiles_roofs_07b_020"/>
+  <tile enum="SlopeE3" tile="melos_tiles_roofs_07b_019"/>
+  <tile enum="SlopePt5S" tile="melos_tiles_roofs_07b_031" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="melos_tiles_roofs_07b_030" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="melos_tiles_roofs_07b_031"/>
+  <tile enum="SlopeOnePt5E" tile="melos_tiles_roofs_07b_030"/>
+  <tile enum="SlopeTwoPt5S" tile="melos_tiles_roofs_07b_031" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="melos_tiles_roofs_07b_030" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="melos_tiles_roofs_07b_027"/>
+  <tile enum="Inner2" tile="melos_tiles_roofs_07b_028"/>
+  <tile enum="Inner3" tile="melos_tiles_roofs_07b_029"/>
+  <tile enum="Outer1" tile="melos_tiles_roofs_07b_024"/>
+  <tile enum="Outer2" tile="melos_tiles_roofs_07b_025"/>
+  <tile enum="Outer3" tile="melos_tiles_roofs_07b_026"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="melos_tiles_roofs_07b_040"/>
+  <tile enum="CornerSW2" tile="melos_tiles_roofs_07b_041"/>
+  <tile enum="CornerSW3" tile="melos_tiles_roofs_07b_042"/>
+  <tile enum="CornerNE1" tile="melos_tiles_roofs_07b_045"/>
+  <tile enum="CornerNE2" tile="melos_tiles_roofs_07b_044"/>
+  <tile enum="CornerNE3" tile="melos_tiles_roofs_07b_043"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="melos_tiles_roofs_08b_016"/>
+  <tile enum="SlopeS2" tile="melos_tiles_roofs_08b_017"/>
+  <tile enum="SlopeS3" tile="melos_tiles_roofs_08b_018"/>
+  <tile enum="SlopeE1" tile="melos_tiles_roofs_08b_021"/>
+  <tile enum="SlopeE2" tile="melos_tiles_roofs_08b_020"/>
+  <tile enum="SlopeE3" tile="melos_tiles_roofs_08b_019"/>
+  <tile enum="SlopePt5S" tile="melos_tiles_roofs_08b_031" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="melos_tiles_roofs_08b_030" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="melos_tiles_roofs_08b_031"/>
+  <tile enum="SlopeOnePt5E" tile="melos_tiles_roofs_08b_030"/>
+  <tile enum="SlopeTwoPt5S" tile="melos_tiles_roofs_08b_031" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="melos_tiles_roofs_08b_030" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="melos_tiles_roofs_08b_027"/>
+  <tile enum="Inner2" tile="melos_tiles_roofs_08b_028"/>
+  <tile enum="Inner3" tile="melos_tiles_roofs_08b_029"/>
+  <tile enum="Outer1" tile="melos_tiles_roofs_08b_024"/>
+  <tile enum="Outer2" tile="melos_tiles_roofs_08b_025"/>
+  <tile enum="Outer3" tile="melos_tiles_roofs_08b_026"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="melos_tiles_roofs_08b_040"/>
+  <tile enum="CornerSW2" tile="melos_tiles_roofs_08b_041"/>
+  <tile enum="CornerSW3" tile="melos_tiles_roofs_08b_042"/>
+  <tile enum="CornerNE1" tile="melos_tiles_roofs_08b_045"/>
+  <tile enum="CornerNE2" tile="melos_tiles_roofs_08b_044"/>
+  <tile enum="CornerNE3" tile="melos_tiles_roofs_08b_043"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="melos_tiles_roofs_09b_016"/>
+  <tile enum="SlopeS2" tile="melos_tiles_roofs_09b_017"/>
+  <tile enum="SlopeS3" tile="melos_tiles_roofs_09b_018"/>
+  <tile enum="SlopeE1" tile="melos_tiles_roofs_09b_021"/>
+  <tile enum="SlopeE2" tile="melos_tiles_roofs_09b_020"/>
+  <tile enum="SlopeE3" tile="melos_tiles_roofs_09b_019"/>
+  <tile enum="SlopePt5S" tile="melos_tiles_roofs_09b_031" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="melos_tiles_roofs_09b_030" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="melos_tiles_roofs_09b_031"/>
+  <tile enum="SlopeOnePt5E" tile="melos_tiles_roofs_09b_030"/>
+  <tile enum="SlopeTwoPt5S" tile="melos_tiles_roofs_09b_031" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="melos_tiles_roofs_09b_030" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="melos_tiles_roofs_09b_027"/>
+  <tile enum="Inner2" tile="melos_tiles_roofs_09b_028"/>
+  <tile enum="Inner3" tile="melos_tiles_roofs_09b_029"/>
+  <tile enum="Outer1" tile="melos_tiles_roofs_09b_024"/>
+  <tile enum="Outer2" tile="melos_tiles_roofs_09b_025"/>
+  <tile enum="Outer3" tile="melos_tiles_roofs_09b_026"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="melos_tiles_roofs_09b_040"/>
+  <tile enum="CornerSW2" tile="melos_tiles_roofs_09b_041"/>
+  <tile enum="CornerSW3" tile="melos_tiles_roofs_09b_042"/>
+  <tile enum="CornerNE1" tile="melos_tiles_roofs_09b_045"/>
+  <tile enum="CornerNE2" tile="melos_tiles_roofs_09b_044"/>
+  <tile enum="CornerNE3" tile="melos_tiles_roofs_09b_043"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="melos_tiles_roofs_10b_016"/>
+  <tile enum="SlopeS2" tile="melos_tiles_roofs_10b_017"/>
+  <tile enum="SlopeS3" tile="melos_tiles_roofs_10b_018"/>
+  <tile enum="SlopeE1" tile="melos_tiles_roofs_10b_021"/>
+  <tile enum="SlopeE2" tile="melos_tiles_roofs_10b_020"/>
+  <tile enum="SlopeE3" tile="melos_tiles_roofs_10b_019"/>
+  <tile enum="SlopePt5S" tile="melos_tiles_roofs_10b_031" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="melos_tiles_roofs_10b_030" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="melos_tiles_roofs_10b_031"/>
+  <tile enum="SlopeOnePt5E" tile="melos_tiles_roofs_10b_030"/>
+  <tile enum="SlopeTwoPt5S" tile="melos_tiles_roofs_10b_031" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="melos_tiles_roofs_10b_030" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="melos_tiles_roofs_10b_027"/>
+  <tile enum="Inner2" tile="melos_tiles_roofs_10b_028"/>
+  <tile enum="Inner3" tile="melos_tiles_roofs_10b_029"/>
+  <tile enum="Outer1" tile="melos_tiles_roofs_10b_024"/>
+  <tile enum="Outer2" tile="melos_tiles_roofs_10b_025"/>
+  <tile enum="Outer3" tile="melos_tiles_roofs_10b_026"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="melos_tiles_roofs_10b_040"/>
+  <tile enum="CornerSW2" tile="melos_tiles_roofs_10b_041"/>
+  <tile enum="CornerSW3" tile="melos_tiles_roofs_10b_042"/>
+  <tile enum="CornerNE1" tile="melos_tiles_roofs_10b_045"/>
+  <tile enum="CornerNE2" tile="melos_tiles_roofs_10b_044"/>
+  <tile enum="CornerNE3" tile="melos_tiles_roofs_10b_043"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="roofs_01_000"/>
+  <tile enum="SlopeS2" tile="roofs_01_001"/>
+  <tile enum="SlopeS3" tile="roofs_01_002"/>
+  <tile enum="SlopeE1" tile="roofs_01_005"/>
+  <tile enum="SlopeE2" tile="roofs_01_004"/>
+  <tile enum="SlopeE3" tile="roofs_01_003"/>
+  <tile enum="SlopePt5S" tile="roofs_01_015" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="roofs_01_014" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="roofs_01_015"/>
+  <tile enum="SlopeOnePt5E" tile="roofs_01_014"/>
+  <tile enum="SlopeTwoPt5S" tile="roofs_01_071"/>
+  <tile enum="SlopeTwoPt5E" tile="roofs_01_070"/>
+  <tile enum="ShallowSlopeW1" tile="roofs_01_083"/>
+  <tile enum="ShallowSlopeW2" tile="roofs_01_082"/>
+  <tile enum="ShallowSlopeE1" tile="roofs_01_080"/>
+  <tile enum="ShallowSlopeE2" tile="roofs_01_081"/>
+  <tile enum="ShallowSlopeN1" tile="roofs_01_084"/>
+  <tile enum="ShallowSlopeN2" tile="roofs_01_085"/>
+  <tile enum="ShallowSlopeS1" tile="roofs_01_087"/>
+  <tile enum="ShallowSlopeS2" tile="roofs_01_086"/>
+  <tile enum="Inner1" tile="roofs_01_011"/>
+  <tile enum="Inner2" tile="roofs_01_012"/>
+  <tile enum="Inner3" tile="roofs_01_013"/>
+  <tile enum="Outer1" tile="roofs_01_008"/>
+  <tile enum="Outer2" tile="roofs_01_009"/>
+  <tile enum="Outer3" tile="roofs_01_010"/>
+  <tile enum="InnerPt5" tile="roofs_01_067"/>
+  <tile enum="InnerOnePt5" tile="roofs_01_068"/>
+  <tile enum="InnerTwoPt5" tile="roofs_01_069"/>
+  <tile enum="OuterPt5" tile="roofs_01_064"/>
+  <tile enum="OuterOnePt5" tile="roofs_01_065"/>
+  <tile enum="OuterTwoPt5" tile="roofs_01_066"/>
+  <tile enum="CornerSW1" tile="roofs_01_024"/>
+  <tile enum="CornerSW2" tile="roofs_01_025"/>
+  <tile enum="CornerSW3" tile="roofs_01_026"/>
+  <tile enum="CornerNE1" tile="roofs_01_029"/>
+  <tile enum="CornerNE2" tile="roofs_01_028"/>
+  <tile enum="CornerNE3" tile="roofs_01_027"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="roofs_01_032"/>
+  <tile enum="SlopeS2" tile="roofs_01_033"/>
+  <tile enum="SlopeS3" tile="roofs_01_034"/>
+  <tile enum="SlopeE1" tile="roofs_01_037"/>
+  <tile enum="SlopeE2" tile="roofs_01_036"/>
+  <tile enum="SlopeE3" tile="roofs_01_035"/>
+  <tile enum="SlopePt5S" tile="roofs_01_047" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="roofs_01_046" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="roofs_01_047"/>
+  <tile enum="SlopeOnePt5E" tile="roofs_01_046"/>
+  <tile enum="SlopeTwoPt5S" tile="roofs_01_079"/>
+  <tile enum="SlopeTwoPt5E" tile="roofs_01_078"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="roofs_01_043"/>
+  <tile enum="Inner2" tile="roofs_01_044"/>
+  <tile enum="Inner3" tile="roofs_01_045"/>
+  <tile enum="Outer1" tile="roofs_01_040"/>
+  <tile enum="Outer2" tile="roofs_01_041"/>
+  <tile enum="Outer3" tile="roofs_01_042"/>
+  <tile enum="InnerPt5" tile="roofs_01_075"/>
+  <tile enum="InnerOnePt5" tile="roofs_01_076"/>
+  <tile enum="InnerTwoPt5" tile="roofs_01_077"/>
+  <tile enum="OuterPt5" tile="roofs_01_072"/>
+  <tile enum="OuterOnePt5" tile="roofs_01_073"/>
+  <tile enum="OuterTwoPt5" tile="roofs_01_074"/>
+  <tile enum="CornerSW1" tile="roofs_01_056"/>
+  <tile enum="CornerSW2" tile="roofs_01_057"/>
+  <tile enum="CornerSW3" tile="roofs_01_058"/>
+  <tile enum="CornerNE1" tile="roofs_01_061"/>
+  <tile enum="CornerNE2" tile="roofs_01_060"/>
+  <tile enum="CornerNE3" tile="roofs_01_059"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="roofs_02_000"/>
+  <tile enum="SlopeS2" tile="roofs_02_001"/>
+  <tile enum="SlopeS3" tile="roofs_02_002"/>
+  <tile enum="SlopeE1" tile="roofs_02_005"/>
+  <tile enum="SlopeE2" tile="roofs_02_004"/>
+  <tile enum="SlopeE3" tile="roofs_02_003"/>
+  <tile enum="SlopePt5S" tile="roofs_02_015" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="roofs_02_014" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="roofs_02_015"/>
+  <tile enum="SlopeOnePt5E" tile="roofs_02_014"/>
+  <tile enum="SlopeTwoPt5S" tile="roofs_02_015" offset="-1,-1"/>
+  <tile enum="SlopeTwoPt5E" tile="roofs_02_014" offset="-1,-1"/>
+  <tile enum="ShallowSlopeW1" tile="roofs_02_083"/>
+  <tile enum="ShallowSlopeW2" tile="roofs_02_082"/>
+  <tile enum="ShallowSlopeE1" tile="roofs_02_080"/>
+  <tile enum="ShallowSlopeE2" tile="roofs_02_081"/>
+  <tile enum="ShallowSlopeN1" tile="roofs_02_084"/>
+  <tile enum="ShallowSlopeN2" tile="roofs_02_085"/>
+  <tile enum="ShallowSlopeS1" tile="roofs_02_087"/>
+  <tile enum="ShallowSlopeS2" tile="roofs_02_086"/>
+  <tile enum="Inner1" tile="roofs_02_011"/>
+  <tile enum="Inner2" tile="roofs_02_012"/>
+  <tile enum="Inner3" tile="roofs_02_013"/>
+  <tile enum="Outer1" tile="roofs_02_008"/>
+  <tile enum="Outer2" tile="roofs_02_009"/>
+  <tile enum="Outer3" tile="roofs_02_010"/>
+  <tile enum="InnerPt5" tile="roofs_02_067"/>
+  <tile enum="InnerOnePt5" tile="roofs_02_068"/>
+  <tile enum="InnerTwoPt5" tile="roofs_02_069"/>
+  <tile enum="OuterPt5" tile="roofs_02_064"/>
+  <tile enum="OuterOnePt5" tile="roofs_02_065"/>
+  <tile enum="OuterTwoPt5" tile="roofs_02_066"/>
+  <tile enum="CornerSW1" tile="roofs_02_024"/>
+  <tile enum="CornerSW2" tile="roofs_02_025"/>
+  <tile enum="CornerSW3" tile="roofs_02_026"/>
+  <tile enum="CornerNE1" tile="roofs_02_029"/>
+  <tile enum="CornerNE2" tile="roofs_02_028"/>
+  <tile enum="CornerNE3" tile="roofs_02_027"/>
+ </tile_entry>
+ <tile_entry category="roof_slopes">
+  <tile enum="SlopeS1" tile="roofs_03_000"/>
+  <tile enum="SlopeS2" tile="roofs_03_001"/>
+  <tile enum="SlopeS3" tile="roofs_03_002"/>
+  <tile enum="SlopeE1" tile="roofs_03_005"/>
+  <tile enum="SlopeE2" tile="roofs_03_004"/>
+  <tile enum="SlopeE3" tile="roofs_03_003"/>
+  <tile enum="SlopePt5S" tile="roofs_03_015" offset="1,1"/>
+  <tile enum="SlopePt5E" tile="roofs_03_014" offset="1,1"/>
+  <tile enum="SlopeOnePt5S" tile="roofs_03_015"/>
+  <tile enum="SlopeOnePt5E" tile="roofs_03_014"/>
+  <tile enum="SlopeTwoPt5S" tile="roofs_03_071"/>
+  <tile enum="SlopeTwoPt5E" tile="roofs_03_070"/>
+  <tile enum="ShallowSlopeW1" tile=""/>
+  <tile enum="ShallowSlopeW2" tile=""/>
+  <tile enum="ShallowSlopeE1" tile=""/>
+  <tile enum="ShallowSlopeE2" tile=""/>
+  <tile enum="ShallowSlopeN1" tile=""/>
+  <tile enum="ShallowSlopeN2" tile=""/>
+  <tile enum="ShallowSlopeS1" tile=""/>
+  <tile enum="ShallowSlopeS2" tile=""/>
+  <tile enum="Inner1" tile="roofs_03_011"/>
+  <tile enum="Inner2" tile="roofs_03_012"/>
+  <tile enum="Inner3" tile="roofs_03_013"/>
+  <tile enum="Outer1" tile="roofs_03_008"/>
+  <tile enum="Outer2" tile="roofs_03_009"/>
+  <tile enum="Outer3" tile="roofs_03_010"/>
+  <tile enum="InnerPt5" tile=""/>
+  <tile enum="InnerOnePt5" tile=""/>
+  <tile enum="InnerTwoPt5" tile=""/>
+  <tile enum="OuterPt5" tile=""/>
+  <tile enum="OuterOnePt5" tile=""/>
+  <tile enum="OuterTwoPt5" tile=""/>
+  <tile enum="CornerSW1" tile="roofs_03_024"/>
+  <tile enum="CornerSW2" tile="roofs_03_025"/>
+  <tile enum="CornerSW3" tile="roofs_03_026"/>
+  <tile enum="CornerNE1" tile="roofs_03_029"/>
+  <tile enum="CornerNE2" tile="roofs_03_028"/>
+  <tile enum="CornerNE3" tile="roofs_03_027"/>
+ </tile_entry>
+ <tile_entry category="stairs">
+  <tile enum="West1" tile="fixtures_stairs_01_064"/>
+  <tile enum="West2" tile="fixtures_stairs_01_065"/>
+  <tile enum="West3" tile="fixtures_stairs_01_066"/>
+  <tile enum="North1" tile="fixtures_stairs_01_072"/>
+  <tile enum="North2" tile="fixtures_stairs_01_073"/>
+  <tile enum="North3" tile="fixtures_stairs_01_074"/>
+ </tile_entry>
+ <tile_entry category="windows">
+  <tile enum="West" tile="fixtures_windows_01_000"/>
+  <tile enum="North" tile="fixtures_windows_01_001"/>
+ </tile_entry>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_029"/>
+   <tile x="0" y="1" name="fixtures_fireplaces_01_028"/>
+   <tile x="0" y="2" name="fixtures_fireplaces_01_027"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_008"/>
+   <tile x="1" y="0" name="fixtures_fireplaces_01_009"/>
+   <tile x="2" y="0" name="fixtures_fireplaces_01_010"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_005"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_000"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_031"/>
+   <tile x="0" y="1" name="fixtures_fireplaces_01_030"/>
+   <tile x="0" y="2" name="fixtures_fireplaces_01_023"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_fireplaces_01_014"/>
+   <tile x="1" y="0" name="fixtures_fireplaces_01_015"/>
+   <tile x="2" y="0" name="fixtures_fireplaces_01_022"/>
+  </entry>
+ </furniture>
+ <furniture corners="true">
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_counters_01_011"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_counters_01_013"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="fixtures_counters_01_015"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="fixtures_counters_01_009"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="fixtures_counters_01_010"/>
+  </entry>
+  <entry orient="NW">
+   <tile x="0" y="0" name="fixtures_counters_01_012"/>
+  </entry>
+  <entry orient="NE">
+   <tile x="0" y="0" name="fixtures_counters_01_014"/>
+  </entry>
+  <entry orient="SE">
+   <tile x="0" y="0" name="fixtures_counters_01_008"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_056"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_057"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_058"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_059"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_sinks_01_016"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_sinks_01_017"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="fixtures_sinks_01_018"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="fixtures_sinks_01_019"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="appliances_refrigeration_01_013"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="appliances_refrigeration_01_012"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="appliances_refrigeration_01_015"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="appliances_refrigeration_01_014"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="appliances_cooking_01_000"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="appliances_cooking_01_001"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="appliances_cooking_01_002"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="appliances_cooking_01_003"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_bathroom_01_033"/>
+   <tile x="0" y="1" name="fixtures_bathroom_01_035"/>
+   <tile x="1" y="0" name="fixtures_bathroom_01_034"/>
+   <tile x="1" y="1" name="fixtures_bathroom_01_036"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_bathroom_01_032"/>
+   <tile x="0" y="1" name="fixtures_bathroom_01_035"/>
+   <tile x="1" y="0" name="fixtures_bathroom_01_034"/>
+   <tile x="1" y="1" name="fixtures_bathroom_01_036"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="fixtures_bathroom_01_001"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="fixtures_bathroom_01_000"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="fixtures_bathroom_01_002"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="fixtures_bathroom_01_003"/>
+  </entry>
+ </furniture>
+ <furniture layer="WallFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="walls_decoration_01_011"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="walls_decoration_01_010"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_056"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_057"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_059"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_058"/>
+  </entry>
+ </furniture>
+ <furniture corners="true">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_024"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_026"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_028"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_030"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_038"/>
+  </entry>
+ </furniture>
+ <furniture corners="true">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_048"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_050"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_052"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_054"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_056"/>
+  </entry>
+ </furniture>
+ <furniture layer="FloorFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_rugs_02_068"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_02_066"/>
+   <tile x="0" y="2" name="melos_tiles_rugs_02_064"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_02_069"/>
+   <tile x="1" y="1" name="melos_tiles_rugs_02_067"/>
+   <tile x="1" y="2" name="melos_tiles_rugs_02_065"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_rugs_02_073"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_02_072"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_02_075"/>
+   <tile x="1" y="1" name="melos_tiles_rugs_02_074"/>
+   <tile x="2" y="0" name="melos_tiles_rugs_02_077"/>
+   <tile x="2" y="1" name="melos_tiles_rugs_02_076"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_019"/>
+   <tile x="0" y="1" name="furniture_seating_indoor_01_018"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_017"/>
+   <tile x="1" y="0" name="furniture_seating_indoor_01_016"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_023"/>
+   <tile x="0" y="1" name="furniture_seating_indoor_01_022"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="furniture_seating_indoor_01_020"/>
+   <tile x="1" y="0" name="furniture_seating_indoor_01_021"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="vegetation_indoor_01_011"/>
+  </entry>
+ </furniture>
+ <furniture layer="FloorFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_032"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_033"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_036"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_037"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_040"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_041"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_044"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_045"/>
+  </entry>
+ </furniture>
+ <furniture layer="FloorFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_rugs_02_020"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_02_018"/>
+   <tile x="0" y="2" name="melos_tiles_rugs_02_016"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_02_021"/>
+   <tile x="1" y="1" name="melos_tiles_rugs_02_019"/>
+   <tile x="1" y="2" name="melos_tiles_rugs_02_017"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_rugs_02_025"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_02_024"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_02_027"/>
+   <tile x="1" y="1" name="melos_tiles_rugs_02_026"/>
+   <tile x="2" y="0" name="melos_tiles_rugs_02_029"/>
+   <tile x="2" y="1" name="melos_tiles_rugs_02_028"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_bedding_01_030"/>
+   <tile x="0" y="1" name="furniture_bedding_01_028"/>
+   <tile x="1" y="0" name="furniture_bedding_01_031"/>
+   <tile x="1" y="1" name="furniture_bedding_01_029"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_bedding_01_025"/>
+   <tile x="0" y="1" name="furniture_bedding_01_024"/>
+   <tile x="1" y="0" name="furniture_bedding_01_027"/>
+   <tile x="1" y="1" name="furniture_bedding_01_026"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="furniture_bedding_01_018"/>
+   <tile x="0" y="1" name="furniture_bedding_01_016"/>
+   <tile x="1" y="0" name="furniture_bedding_01_019"/>
+   <tile x="1" y="1" name="furniture_bedding_01_017"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="furniture_bedding_01_021"/>
+   <tile x="0" y="1" name="furniture_bedding_01_020"/>
+   <tile x="1" y="0" name="furniture_bedding_01_023"/>
+   <tile x="1" y="1" name="furniture_bedding_01_022"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_025"/>
+   <tile x="0" y="1" name="melos_tiles_furniture_random_02_024"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_026"/>
+   <tile x="1" y="0" name="melos_tiles_furniture_random_02_027"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_029"/>
+   <tile x="0" y="1" name="melos_tiles_furniture_random_02_028"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_030"/>
+   <tile x="1" y="0" name="melos_tiles_furniture_random_02_031"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="location_business_office_generic_01_041"/>
+   <tile x="0" y="1" name="location_business_office_generic_01_040"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="location_business_office_generic_01_042"/>
+   <tile x="1" y="0" name="location_business_office_generic_01_043"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="location_business_office_generic_01_047"/>
+   <tile x="0" y="1" name="location_business_office_generic_01_046"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="location_business_office_generic_01_044"/>
+   <tile x="1" y="0" name="location_business_office_generic_01_045"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="trashcontainers_01_020"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="appliances_com_01_009"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="appliances_com_01_008"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="appliances_com_01_011"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="appliances_com_01_010"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="carpentry_01_045"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="carpentry_01_044"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="carpentry_01_047"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="carpentry_01_046"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_093"/>
+   <tile x="0" y="1" name="melos_tiles_furniture_random_01_092"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_01_094"/>
+   <tile x="1" y="0" name="melos_tiles_furniture_random_01_095"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_092"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_093"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_094"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_095"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="appliances_television_01_008"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="appliances_television_01_009"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="appliances_television_01_010"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="appliances_television_01_011"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_tables_high_01_022"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_tables_high_01_021"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_tables_high_01_011"/>
+   <tile x="0" y="1" name="furniture_tables_high_01_010"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_tables_high_01_008"/>
+   <tile x="1" y="0" name="furniture_tables_high_01_009"/>
+  </entry>
+ </furniture>
+ <furniture corners="true" layer="WallFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_049"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_051"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_053"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_055"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_057"/>
+  </entry>
+  <entry orient="NW">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_059"/>
+  </entry>
+  <entry orient="NE">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_061"/>
+  </entry>
+  <entry orient="SE">
+   <tile x="0" y="0" name="melos_tiles_wall_deco_05_063"/>
+  </entry>
+ </furniture>
+ <furniture corners="true" layer="FloorFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_000"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_001"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_004"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_005"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_008"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_009"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_012"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_013"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_016"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_017"/>
+  </entry>
+  <entry orient="NW">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_020"/>
+   <tile x="1" y="0" name="melos_tiles_rugs_06_021"/>
+  </entry>
+ </furniture>
+ <furniture corners="true" layer="FloorFurniture">
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_003"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_002"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_007"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_006"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_011"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_010"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_015"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_014"/>
+  </entry>
+  <entry orient="SW">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_019"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_018"/>
+  </entry>
+  <entry orient="NW">
+   <tile x="0" y="0" name="melos_tiles_rugs_06_023"/>
+   <tile x="0" y="1" name="melos_tiles_rugs_06_022"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_088"/>
+  </entry>
+  <entry orient="N">
+   <tile x="1" y="0" name="melos_tiles_furniture_random_02_089"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_090"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="melos_tiles_furniture_random_02_091"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="appliances_television_01_005"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="appliances_television_01_004"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="appliances_television_01_007"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="appliances_television_01_006"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="furniture_seating_indoor_02_001"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="furniture_seating_indoor_02_000"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="furniture_seating_indoor_02_003"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="furniture_seating_indoor_02_002"/>
+  </entry>
+ </furniture>
+ <furniture>
+  <entry orient="W">
+   <tile x="0" y="0" name="carpentry_02_068"/>
+  </entry>
+  <entry orient="N">
+   <tile x="0" y="0" name="carpentry_02_069"/>
+  </entry>
+  <entry orient="E">
+   <tile x="0" y="0" name="carpentry_02_070"/>
+  </entry>
+  <entry orient="S">
+   <tile x="0" y="0" name="carpentry_02_071"/>
+  </entry>
+ </furniture>
+ <user_tiles>
+  <tile tile="DylansGardenStuff02_048"/>
+  <tile tile="DylansGardenStuff02_061"/>
+  <tile tile="DylansJunkstacks01_020"/>
+  <tile tile="DylansJunkstacks02_059"/>
+  <tile tile="appliances_cooking_01_068"/>
+  <tile tile="carpentry_01_061"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_000"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_001"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_002"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_003"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_004"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_005"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_007"/>
+  <tile tile="edit_ddd_RUS_Forest Survival_01_013"/>
+  <tile tile="fixtures_counters_01_011"/>
+  <tile tile="fixtures_doors_02_005"/>
+  <tile tile="fixtures_windows_curtains_erika_03_008"/>
+  <tile tile="floors_interior_tilesandwood_erika_01_040"/>
+  <tile tile="furniture_seating_indoor_01_056"/>
+  <tile tile="furniture_seating_indoor_erika_01_280"/>
+  <tile tile="furniture_seating_indoor_erika_02_000"/>
+  <tile tile="furniture_seating_indoor_erika_03_020"/>
+  <tile tile="furniture_seating_indoor_erika_03_029"/>
+  <tile tile="furniture_seating_outdoor_erika_01_004"/>
+  <tile tile="furniture_seating_outdoor_erika_01_005"/>
+  <tile tile="furniture_storage_02_010"/>
+  <tile tile="furniture_storage_02_029"/>
+  <tile tile="furniture_storage_erika_03_024"/>
+  <tile tile="furniture_storage_erika_03_039"/>
+  <tile tile="furniture_tables_high_01_010"/>
+  <tile tile="furniture_tables_high_01_011"/>
+  <tile tile="furniture_tables_low_erika_01_056"/>
+  <tile tile="furniture_tables_low_erika_01_057"/>
+  <tile tile="ivery_uppercabinets_097"/>
+  <tile tile="ivery_uppercabinets_100"/>
+  <tile tile="ivery_uppercabinets_103"/>
+  <tile tile="lighting_indoor_erika_01_008"/>
+  <tile tile="lighting_indoor_erika_01_032"/>
+  <tile tile="lighting_indoor_erika_01_049"/>
+  <tile tile="lighting_indoor_erika_01_060"/>
+  <tile tile="lighting_outdoor_01_024"/>
+  <tile tile="lighting_outdoor_01_028"/>
+  <tile tile="location_community_park_01_024"/>
+  <tile tile="location_community_park_01_025"/>
+  <tile tile="location_community_park_01_027"/>
+  <tile tile="location_community_park_01_028"/>
+  <tile tile="location_community_park_01_029"/>
+  <tile tile="melos_tiles_fireplaces_chimneys_01_100"/>
+  <tile tile="melos_tiles_fireplaces_chimneys_01_104"/>
+  <tile tile="melos_tiles_furniture_seating_03_044"/>
+  <tile tile="melos_tiles_furniture_seating_03_045"/>
+  <tile tile="melos_tiles_furniture_tables_low_01_123"/>
+  <tile tile="melos_tiles_gardencenter_02_112"/>
+  <tile tile="melos_tiles_gardencenter_02_113"/>
+  <tile tile="melos_tiles_gardencenter_02_116"/>
+  <tile tile="melos_tiles_gardencenter_02_117"/>
+  <tile tile="melos_tiles_railings_01_029"/>
+  <tile tile="melos_tiles_railings_01_030"/>
+  <tile tile="melos_tiles_railings_01_031"/>
+  <tile tile="melos_tiles_railings_01_032"/>
+  <tile tile="melos_tiles_railings_01_033"/>
+  <tile tile="melos_tiles_railings_01_036"/>
+  <tile tile="melos_tiles_railings_01_047"/>
+  <tile tile="melos_tiles_random_props_01a_035"/>
+  <tile tile="melos_tiles_random_props_02_106"/>
+  <tile tile="roofs_02_000"/>
+  <tile tile="roofs_02_001"/>
+  <tile tile="roofs_02_002"/>
+  <tile tile="roofs_02_006"/>
+  <tile tile="roofs_02_011"/>
+  <tile tile="roofs_02_012"/>
+  <tile tile="roofs_accents_01_003"/>
+  <tile tile="roofs_accents_01_005"/>
+  <tile tile="roofs_accents_01_006"/>
+  <tile tile="roofs_accents_01_008"/>
+  <tile tile="roofs_accents_01_009"/>
+  <tile tile="roofs_accents_01_010"/>
+  <tile tile="roofs_accents_01_011"/>
+  <tile tile="roofs_accents_01_013"/>
+  <tile tile="roofs_accents_01_014"/>
+  <tile tile="roofs_accents_01_017"/>
+  <tile tile="roofs_accents_01_018"/>
+  <tile tile="roofs_accents_01_028"/>
+  <tile tile="roofs_accents_01_029"/>
+  <tile tile="roofs_accents_01_030"/>
+  <tile tile="roofs_accents_01_036"/>
+  <tile tile="roofs_accents_01_037"/>
+  <tile tile="roofs_accents_01_038"/>
+  <tile tile="roofs_accents_erika_01_008"/>
+  <tile tile="trash_erika_01_038"/>
+  <tile tile="trashcontainers_01_017"/>
+  <tile tile="walls_exterior_roofs_06_060"/>
+  <tile tile="walls_exterior_roofs_06_061"/>
+  <tile tile="walls_exterior_wooden_01_028"/>
+  <tile tile="walls_exterior_wooden_01_029"/>
+  <tile tile="walls_exterior_wooden_01_031"/>
+ </user_tiles>
+ <used_tiles>33 86 51 84 41 87 95 100 20 19 18 17 21 22 23 15 16 14 13 12 11 10 9 8 7 6 5 26 25 27 28 32 31 30 29 24 66 4 1 3 96 94 93 92 91 90 98 97 88 89 72 71 69 70 75 77 76 82 83 85 55 49 50 39 38 36 35 37 43 44 40 42 52 53 73 74 78 79 80 81 99 68 45 48 54 47 46 34 63 62 61 60 59 57 56 58 2 64 65 67</used_tiles>
+ <used_furniture>0 1 2 3 28 7 4 29 5 6 8 9 10 11 12 13 14 15 30 16 31 32 17 18 19 33 26 20 34 21 35 22 23 24 36 25 27</used_furniture>
+ <room Name="Foyer" InternalName="hall" Color="255 255 255" InteriorWall="85" InteriorWallTrim="0" Floor="50" GrimeFloor="64" GrimeWall="66"/>
+ <room Name="Hall" InternalName="hall" Color="200 200 200" InteriorWall="86" InteriorWallTrim="0" Floor="51" GrimeFloor="0" GrimeWall="0"/>
+ <room Name="Living Room" InternalName="livingroom" Color="255 0 0" InteriorWall="85" InteriorWallTrim="0" Floor="50" GrimeFloor="64" GrimeWall="66"/>
+ <room Name="Dining Room" InternalName="diningroom" Color="255 0 128" InteriorWall="84" InteriorWallTrim="0" Floor="41" GrimeFloor="0" GrimeWall="0"/>
+ <room Name="Bathroom" InternalName="bathroom" Color="255 128 0" InteriorWall="84" InteriorWallTrim="0" Floor="41" GrimeFloor="0" GrimeWall="0"/>
+ <room Name="Kitchen" InternalName="kitchen" Color="0 255 0" InteriorWall="85" InteriorWallTrim="0" Floor="50" GrimeFloor="64" GrimeWall="66"/>
+ <room Name="Bedroom1" InternalName="bedroom" Color="0 0 255" InteriorWall="85" InteriorWallTrim="0" Floor="60" GrimeFloor="64" GrimeWall="66"/>
+ <room Name="Bedroom2" InternalName="bedroom" Color="0 64 255" InteriorWall="84" InteriorWallTrim="0" Floor="41" GrimeFloor="0" GrimeWall="0"/>
+ <room Name="Bedroom3" InternalName="bedroom" Color="0 128 255" InteriorWall="85" InteriorWallTrim="0" Floor="0" GrimeFloor="65" GrimeWall="66"/>
+ <floor>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="15" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="16" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="9" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="10" y="15" dir="N" Tile="100"/>
+  <object type="wall" length="4" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="12" y="9" dir="N" Tile="0"/>
+  <object type="wall" length="6" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="12" y="9" dir="W" Tile="0"/>
+  <object type="furniture" FurnitureTiles="0" orient="N" x="14" y="8"/>
+  <object type="furniture" FurnitureTiles="1" orient="N" x="15" y="8"/>
+  <object type="furniture" FurnitureTiles="2" orient="N" x="14" y="8"/>
+  <object type="furniture" FurnitureTiles="3" orient="W" x="8" y="13"/>
+  <object type="furniture" FurnitureTiles="3" orient="SW" x="8" y="14"/>
+  <object type="furniture" FurnitureTiles="3" orient="S" x="9" y="14"/>
+  <object type="furniture" FurnitureTiles="3" orient="S" x="10" y="14"/>
+  <object type="furniture" FurnitureTiles="4" orient="W" x="10" y="9"/>
+  <object type="furniture" FurnitureTiles="5" orient="S" x="9" y="14"/>
+  <object type="furniture" FurnitureTiles="6" orient="S" x="11" y="14"/>
+  <object type="furniture" FurnitureTiles="7" orient="W" x="8" y="12"/>
+  <object type="furniture" FurnitureTiles="3" orient="W" x="8" y="11"/>
+  <object type="door" FrameTile="2" x="13" y="15" dir="N" Tile="3"/>
+  <object type="door" FrameTile="2" x="9" y="9" dir="N" Tile="3"/>
+  <object type="furniture" FurnitureTiles="8" orient="W" x="8" y="6"/>
+  <object type="furniture" FurnitureTiles="9" orient="N" x="9" y="6"/>
+  <object type="furniture" FurnitureTiles="3" orient="W" x="8" y="8"/>
+  <object type="furniture" FurnitureTiles="10" orient="W" x="8" y="8"/>
+  <object type="furniture" FurnitureTiles="11" orient="W" x="12" y="13"/>
+  <object type="furniture" FurnitureTiles="12" orient="S" x="12" y="14"/>
+  <object type="furniture" FurnitureTiles="13" orient="W" x="8" y="7"/>
+  <object type="furniture" FurnitureTiles="14" orient="N" x="14" y="10"/>
+  <object type="furniture" FurnitureTiles="15" orient="S" x="15" y="13"/>
+  <object type="stairs" x="9" y="8" dir="W" Tile="99"/>
+  <object type="furniture" FurnitureTiles="16" orient="E" x="17" y="8"/>
+  <object type="furniture" FurnitureTiles="17" orient="E" x="8" y="7"/>
+  <object type="furniture" FurnitureTiles="18" orient="E" x="9" y="11"/>
+  <object type="door" FrameTile="2" x="13" y="8" dir="N" Tile="3"/>
+  <object type="wall" length="2" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="19" y="10" dir="N" Tile="0"/>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,7,7,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,7,7,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,7,7,1,1,1,1,1,1,1,1,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,6,6,6,6,3,3,3,3,3,3,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <tiles layer="Doors">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Floor">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,18,18,18,18,18,18,18,18,18,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="FloorFurniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,47,0,0,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,47,46,46,46,46,46,46,46,46,46,43,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="FloorOverlay">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,44,46,46,46,46,46,46,46,45,0,0,0,
+0,0,0,0,0,0,0,0,0,47,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,0,0,47,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,59,0,0,0,59,0,0,59,0,0,59,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,57,58,58,58,58,58,58,58,57,0,0,
+0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,57,0,0,
+0,0,0,0,0,0,0,0,0,0,59,59,0,0,0,59,0,0,57,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,56,0,0,
+0,0,0,0,0,0,0,0,15,0,0,30,0,0,0,0,0,0,55,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,64,0,0,0,54,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,51,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,57,0,0,
+0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,57,0,0,
+0,0,0,0,0,0,0,0,58,58,58,58,0,0,0,58,58,58,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,58,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,0,0,
+0,0,0,0,0,0,0,0,65,0,0,24,25,0,0,0,0,0,57,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,62,0,0,32,33,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture3">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1,2,0,0,23,6,21,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,40,3,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,39,59,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,22,52,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture4">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,91,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,36,0,19,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,5,0,0,0,0,0,20,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,10,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,94,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,96,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,94,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,96,0,
+0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,9,14,14,9,9,13,9,14,14,9,12,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+ <floor>
+  <object type="roof" width="10" height="2" RoofType="ShallowSlopeS" Depth="Zero" cappedW="false" cappedN="false" cappedE="false" cappedS="true" CapTiles="89" SlopeTiles="97" TopTiles="0" x="8" y="15"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="9" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="10" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="15" y="15" dir="N" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="16" y="15" dir="N" Tile="100"/>
+  <object type="wall" length="7" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="13" y="8" dir="N" Tile="0"/>
+  <object type="wall" length="3" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="10" y="9" dir="W" Tile="0"/>
+  <object type="wall" length="1" InteriorTile="0" ExteriorTrim="0" InteriorTrim="0" x="10" y="8" dir="N" Tile="0"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="8" y="12" dir="W" Tile="100"/>
+  <object type="window" CurtainsTile="0" ShuttersTile="0" x="8" y="9" dir="W" Tile="100"/>
+  <object type="furniture" FurnitureTiles="19" orient="E" x="11" y="10"/>
+  <object type="furniture" FurnitureTiles="20" orient="E" x="10" y="10"/>
+  <object type="furniture" FurnitureTiles="21" orient="S" x="9" y="14"/>
+  <object type="furniture" FurnitureTiles="22" orient="S" x="11" y="14"/>
+  <object type="furniture" FurnitureTiles="23" orient="S" x="9" y="14"/>
+  <object type="furniture" FurnitureTiles="24" orient="N" x="9" y="13"/>
+  <object type="furniture" FurnitureTiles="25" orient="W" x="8" y="9"/>
+  <object type="furniture" FurnitureTiles="26" orient="E" x="12" y="12"/>
+  <object type="furniture" FurnitureTiles="26" orient="E" x="12" y="9"/>
+  <object type="roof" width="7" height="2" RoofType="ShallowSlopeN" Depth="Zero" cappedW="true" cappedN="true" cappedE="false" cappedS="false" CapTiles="89" SlopeTiles="97" TopTiles="0" x="11" y="6"/>
+  <object type="roof" width="1" height="4" RoofType="ShallowSlopeE" Depth="Zero" cappedW="false" cappedN="true" cappedE="true" cappedS="true" CapTiles="89" SlopeTiles="97" TopTiles="0" x="18" y="9"/>
+  <object type="furniture" FurnitureTiles="27" orient="W" x="8" y="11"/>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,7,7,1,1,1,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,7,7,7,7,7,9,9,9,9,9,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <tiles layer="Curtains">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="FloorOverlay">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,93,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,92,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,10,0,0,0,
+0,0,0,0,0,0,0,0,27,0,63,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,63,0,0,63,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,8,26,0,0,0,0,63,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,58,58,38,57,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,38,57,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Furniture3">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,28,0,60,61,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,29,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Roof">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,78,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,77,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,72,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Roof2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,69,69,69,69,69,69,69,69,69,69,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="WallFurniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,58,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="WallTrim">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,76,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,75,0,0,
+0,0,0,0,0,0,0,0,81,81,81,81,81,81,81,81,81,81,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,
+0,0,0,0,0,0,0,0,9,14,14,9,9,9,9,14,14,9,12,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+ <floor>
+  <object type="roof" width="10" height="7" RoofType="PeakWE" Depth="Three" cappedW="true" cappedN="true" cappedE="true" cappedS="true" CapTiles="89" SlopeTiles="97" TopTiles="0" x="8" y="8"/>
+  <object type="roof" width="4" height="6" RoofType="PeakNS" Depth="Two" cappedW="true" cappedN="true" cappedE="true" cappedS="true" CapTiles="89" SlopeTiles="97" TopTiles="0" x="9" y="9"/>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <tiles layer="Furniture">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Roof">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,86,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,87,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,85,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,84,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,83,0,0,
+0,0,0,0,0,0,0,0,0,80,79,73,74,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Roof2">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,68,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,71,66,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,70,67,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+  <tiles layer="Walls">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+ <floor>
+  <object type="roof" width="10" height="1" RoofType="PeakWE" Depth="Point5" cappedW="true" cappedN="true" cappedE="true" cappedS="true" CapTiles="89" SlopeTiles="97" TopTiles="0" x="8" y="11"/>
+  <rooms>
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</rooms>
+  <tiles layer="Roof">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,89,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</tiles>
+ </floor>
+</building>
